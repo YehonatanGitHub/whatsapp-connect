@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:github.com)",
+      "WebFetch(domain:raw.githubusercontent.com)",
+      "WebFetch(domain:api.github.com)",
+      "Bash(cd \"C:/Users/jonat/Documents/Coding/whatsapp connect\" && npm install 2>&1)",
+      "Bash(cd \"C:\\\\Users\\\\jonat\\\\Documents\\\\Coding\\\\whatsapp connect\" && node_modules/.bin/tsc --noEmit src/storage.ts --target ES2022 --moduleResolution bundler --module ESNext --lib ES2022 2>&1)"
+    ]
+  }
+}
